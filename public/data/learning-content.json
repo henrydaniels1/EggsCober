@@ -1,0 +1,223 @@
+{
+  "learningModules": [
+    {
+      "id": 1,
+      "title": "Choose the Right Layer Breed",
+      "icon": "🐔",
+      "description": "Select the best commercial breeds for optimal egg production",
+      "content": "The most common commercial breeds in Nigeria are: ISA Brown, Lohmann Brown, Hy-Line Brown, Bovans Brown, and Shaver Brown. Good commercial layers can produce 280–330 eggs per year under proper management.",
+      "keyPoints": [
+        "ISA Brown - highly productive",
+        "Lohmann Brown - excellent feed conversion",
+        "Hy-Line Brown - disease resistant",
+        "Bovans Brown - good for hot climates",
+        "Shaver Brown - reliable production"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Buy from a Reputable Hatchery",
+      "icon": "🏪",
+      "description": "Source quality chicks to ensure flock health",
+      "content": "Avoid buying chicks from unknown sources. Always ask your hatchery for vaccination history, hatch date, breed information, and health certificates if available.",
+      "keyPoints": [
+        "Request vaccination history",
+        "Confirm hatch date",
+        "Verify breed authenticity",
+        "Ask for health certificates",
+        "Inspect chicks for signs of disease"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Vaccination Schedule",
+      "icon": "💉",
+      "description": "Protect your flock with timely vaccinations",
+      "content": "Vaccinations are critical for preventing disease outbreaks. Always confirm the exact program with your hatchery or poultry veterinarian, as recommendations can differ by region and disease risk.",
+      "vaccineSchedule": [
+        { "age": "Day 1", "vaccine": "Marek's (usually at hatchery)", "disease": "Marek's Disease" },
+        { "age": "7 days", "vaccine": "Gumboro", "disease": "Infectious Bursal Disease" },
+        { "age": "14 days", "vaccine": "Lasota", "disease": "Newcastle Disease" },
+        { "age": "21 days", "vaccine": "Gumboro (booster)", "disease": "Gumboro" },
+        { "age": "28 days", "vaccine": "Lasota (booster)", "disease": "Newcastle Disease" },
+        { "age": "6 weeks", "vaccine": "Fowl Pox", "disease": "Fowl Pox" },
+        { "age": "7 weeks", "vaccine": "Fowl Typhoid", "disease": "Fowl Typhoid" },
+        { "age": "8 weeks", "vaccine": "Fowl Cholera", "disease": "Fowl Cholera" },
+        { "age": "16 weeks", "vaccine": "Komarov", "disease": "Newcastle Disease" },
+        { "age": "18 weeks", "vaccine": "Egg Drop Syndrome", "disease": "Egg Drop Syndrome" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Vaccine Storage (Very Important)",
+      "icon": "❄️",
+      "description": "Proper storage ensures vaccine effectiveness",
+      "content": "Many vaccine failures happen because the vaccine was stored incorrectly. Vaccines are sensitive to temperature, light, and handling.",
+      "keyPoints": [
+        "Store vaccines at 2–8°C in a refrigerator",
+        "Never freeze vaccines unless manufacturer specifies",
+        "Transport in cooler with ice packs",
+        "Keep away from direct sunlight",
+        "Mix live vaccines only when ready to use",
+        "Discard unused mixed vaccine within recommended period (usually hours)"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Feeding Stages",
+      "icon": "🌾",
+      "description": "Provide appropriate nutrition at each growth stage",
+      "content": "Layers require different feed as they grow. Proper nutrition ensures healthy birds and consistent egg production.",
+      "feedingStages": [
+        { "age": "0–8 weeks", "feed": "Chick Starter", "purpose": "Early growth and development" },
+        { "age": "9–18 weeks", "feed": "Grower Mash", "purpose": "Body development" },
+        { "age": "18 weeks onward", "feed": "Layer Mash", "purpose": "Egg production with extra calcium for strong shells" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Water Management",
+      "icon": "💧",
+      "description": "Never underestimate the importance of clean water",
+      "content": "Birds should have clean water at all times. Cool water during hot weather is especially important. A laying hen can drink much more water during hot Nigerian afternoons.",
+      "keyPoints": [
+        "Provide clean water at all times",
+        "Offer cool water during hot weather",
+        "Clean drinkers daily",
+        "Ensure adequate water supply for flock size",
+        "Monitor water consumption - it indicates flock health"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Housing Requirements",
+      "icon": "🏠",
+      "description": "Create a safe, healthy environment for your birds",
+      "content": "Good housing is essential for bird health, safety, and productivity. Avoid overcrowding as it increases stress and disease spread.",
+      "keyPoints": [
+        "Ensure good ventilation",
+        "Use dry litter material",
+        "Protect from rain and drafts",
+        "Make predator-proof",
+        "Prevent rodent access",
+        "Avoid overcrowding"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Lighting for Layers",
+      "icon": "💡",
+      "description": "Control light to maintain consistent egg production",
+      "content": "Layers need around 14–16 hours of light per day for consistent egg production. Commercial farms often supplement daylight with electric lighting.",
+      "keyPoints": [
+        "Provide 14-16 hours of light daily",
+        "Supplement natural light with electricity",
+        "Use consistent lighting schedule",
+        "Affects both production and bird behavior",
+        "Gradually adjust light hours with seasons"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Egg Collection",
+      "icon": "🥚",
+      "description": "Collect eggs frequently to maintain quality",
+      "content": "Frequent egg collection reduces breakage, keeps eggs cleaner, and discourages birds from eating eggs.",
+      "keyPoints": [
+        "Collect eggs in morning, afternoon, and evening",
+        "Reduces breakage and contamination",
+        "Keeps eggs cleaner and fresher",
+        "Discourages egg eating behavior",
+        "Supports consistent production tracking"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Egg Storage Best Practices",
+      "icon": "📦",
+      "description": "Store eggs properly to maintain quality before sale",
+      "content": "Proper storage preserves egg quality and extends shelf life. Eggs should be stored in specific conditions before reaching customers.",
+      "keyPoints": [
+        "Store in a cool, dry place",
+        "Keep away from direct sunlight",
+        "Store with pointed end down",
+        "Don't wash unless necessary (removes natural coating)",
+        "Maintain consistent temperature",
+        "Rotate stock regularly (FIFO)"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Biosecurity Practices",
+      "icon": "🔒",
+      "description": "Prevent disease outbreaks with strong biosecurity",
+      "content": "One sick bird can infect hundreds. Good biosecurity practices are your first line of defense against disease outbreaks.",
+      "keyPoints": [
+        "Restrict farm visitors",
+        "Disinfect footwear before entry",
+        "Isolate new birds before mixing with flock",
+        "Clean equipment regularly",
+        "Remove dead birds promptly and safely",
+        "Maintain separate equipment for different areas"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Common Diseases in Nigeria",
+      "icon": "⚠️",
+      "description": "Recognize and respond to common poultry diseases",
+      "content": "Watch for signs of these diseases. A sudden drop in egg production is often an early warning sign of illness.",
+      "diseases": [
+        "Newcastle Disease - highly contagious respiratory disease",
+        "Gumboro - affects young birds, reduces immunity",
+        "Fowl Pox - viral disease causing lesions",
+        "Coccidiosis - parasitic intestinal disease",
+        "Fowl Typhoid - bacterial infection",
+        "Chronic Respiratory Disease (CRD) - sneeze-related",
+        "Fowl Cholera - bacterial disease"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Record Keeping",
+      "icon": "📊",
+      "description": "Track data for better farm management",
+      "content": "Successful poultry farmers track almost everything. Detailed records help identify trends, problems, and opportunities for improvement.",
+      "recordsToKeep": [
+        "Number of birds and breed info",
+        "Daily egg production",
+        "Feed consumed and costs",
+        "Mortality rates and causes",
+        "Vaccinations and medications",
+        "Sales and revenue",
+        "Expenses and costs",
+        "Customer orders and feedback"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Website Platform Value",
+      "icon": "🌐",
+      "description": "Leverage technology to grow your business",
+      "content": "Your online platform can add significant value by streamlining sales and internal operations. Integration of farm management features alongside e-commerce capabilities creates a comprehensive business solution.",
+      "customerFeatures": [
+        "Browse available egg sizes and prices",
+        "Book or subscribe for weekly deliveries",
+        "Choose delivery dates",
+        "Pay online securely",
+        "Track order status",
+        "View order history"
+      ],
+      "adminFeatures": [
+        "Inventory management and low-stock alerts",
+        "Daily egg production logging",
+        "Customer management and analytics",
+        "Sales reports and revenue tracking",
+        "Delivery scheduling",
+        "Vaccination calendar",
+        "Feed and expense tracking",
+        "Profit/loss dashboard"
+      ]
+    }
+  ]
+}
